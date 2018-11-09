@@ -52,7 +52,7 @@ authorization : token
 
 ```json
 {
-    message: "access denied"
+    "message" : "access denied"
 }
 ```
 
