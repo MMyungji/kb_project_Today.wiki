@@ -2,6 +2,7 @@ Welcome to the kb_project_Today wiki!
 
 API명세서
 
-baseurl : bghgu.tk:3000/api/
+baseurl : https://today.apps.dev.clayon.io/api/
 
- - [`/*` - 회원가입, 로그인, 이메일 체크](auth)
+ - [`/*` - 회원가입, 로그인, 아이디 체크](auth)
+ - [`/user*` - 사용자 정보 설정](user)
