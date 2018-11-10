@@ -52,7 +52,7 @@ authorization : token
 
 ```json
 {
-    "message" : "access denied"
+    message: "access denied"
 }
 ```
 
@@ -77,7 +77,23 @@ authorization : token
 ```json
 {
     "message": "success",
-    "result": [
+    "totalMoney": 15000,
+    "data": [
+        {
+            "saving_at": "2018-11-10T16:07:39.970Z",
+            "saving_money": 9000,
+            "comment": "다이어트!"
+        },
+        {
+            "saving_at": "2018-11-10T16:07:17.536Z",
+            "saving_money": 2000,
+            "comment": ""
+        },
+        {
+            "saving_at": "2018-11-10T16:06:52.247Z",
+            "saving_money": 1000,
+            "comment": "양말살 돈 저금한다"
+        },
         {
             "saving_at": "2018-11-09T20:54:18.626Z",
             "saving_money": 1000,
