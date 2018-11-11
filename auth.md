@@ -135,7 +135,7 @@ Content-Type: application/json
 
 ```json
 {
-    "message": "wrong email"
+    "message": "wrong id"
 }
 ```
 
