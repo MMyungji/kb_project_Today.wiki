@@ -10,8 +10,8 @@ baseurl : https://today.apps.dev.clayon.io/api/
  - [`/saving*` - 인출하기](withdraw)
  - [`/feeling*` - 오늘의 감정 기록하기](feeling)
  - [`/comfort*` - 위로메세지와 최근 기분좋음 리스트 가져오기](comfort)
-
- - [`/follow*` - 팔로잉하기, 팔로워/팔로잉리스트가져오기, 팔로잉끊기](feeling)
+ - 
+ - [`/follow*` - 팔로잉하기, 팔로워/팔로잉리스트가져오기, 팔로잉끊기](follow)
  - [`/search*` - 팔로잉하기, 팔로워/팔로잉리스트가져오기, 팔로잉끊기](search)
-
  - [`*` - 커뮤니티화면에 들어갈 내용 : 사용자정보, 사용자/팔로잉들의 오늘의 감정](community)
+ - [`/box*` - 팔로잉들에게 응원메세지 보내기, 감정박스 읽어오기](box)
