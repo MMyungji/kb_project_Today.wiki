@@ -31,6 +31,11 @@
         {
             "user_ID": "pink",
             "name": "핑크",
+            "profile_url": "https://kb-today.s3.ap-northeast-2.amazonaws.com/1542218974381.191235029%7D%20%7D"
+        },
+        {
+            "user_ID": "letspi",
+            "name": "잇파이",
             "profile_url": "https://kb-today.s3.ap-northeast-2.amazonaws.com/1541789189792.png"
         }
     ]
