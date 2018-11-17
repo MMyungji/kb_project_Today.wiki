@@ -9,6 +9,7 @@ baseurl : https://today.apps.dev.clayon.io/api/
  - [`/saving*` - 저금하기, 저금리스트 가져오기, 저금 목적가져오기](saving)
  - [`/saving*` - 인출하기](withdraw)
  - [`/feeling*` - 오늘의 감정 기록하기](feeling)
+ - [`/today*` - 오늘의 감정 읽어오기](today)
  - [`/comfort*` - 위로메세지와 최근 기분좋음 리스트 가져오기](comfort)
  - 
  - [`/follow*` - 팔로잉하기, 팔로워/팔로잉리스트가져오기, 팔로잉끊기](follow)
